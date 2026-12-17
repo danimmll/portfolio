@@ -35,38 +35,51 @@ export const EXPERIENCE: Experience[] = [
     period: 'Feb. – jun. 2026',
     place: 'Cáceres, presencial',
     points: [
-      'Proyecto de AXA: resolución de incidencias y mantenimiento evolutivo de aplicaciones del sector asegurador.',
-      'Procesamiento de ficheros con Spring Batch y depuración de consultas en Oracle SQL.',
-      'Trabajo en equipo con metodología ágil, control de versiones con Git y los estándares de calidad del cliente.',
+      'Equipo de desarrollo del proyecto de AXA (sector asegurador): mantenimiento evolutivo y resolución de incidencias en el sistema de gestión de siniestros del cliente.',
+      'Procesos batch con Spring Batch para el tratamiento de ficheros de ancho fijo.',
+      'Análisis y depuración de consultas en Oracle SQL para localizar el origen de los errores.',
+      'Trabajo en equipo con Scrum, control de versiones con Git y los estándares de calidad del cliente.',
     ],
-    tags: ['Java', 'Spring Batch', 'Oracle SQL', 'Git', 'Metodología ágil'],
+    tags: ['Java', 'Spring Batch', 'Oracle SQL', 'Git', 'Scrum'],
   },
   {
     company: 'VIEWNEXT',
     role: 'Formación en desarrollo Java',
     period: 'May. 2025',
     place: 'En remoto',
-    points: [],
-    tags: ['Java'],
+    points: ['Formación en desarrollo con Java y en metodologías de trabajo en equipo.'],
+    tags: ['Java', 'Metodologías ágiles'],
   },
 ];
 
-export const EDUCATION = [
+export interface Education {
+  title: string;
+  center: string;
+  period: string;
+  detail: string;
+}
+
+export const EDUCATION: Education[] = [
   {
     title: 'Grado en Ingeniería Informática',
     center: 'Universidad de Extremadura, Escuela Politécnica de Cáceres',
     period: '2026 – actualidad',
+    detail:
+      'Primer curso: programación en C++ (estructuras de datos y TAD), circuitos digitales con Logisim, Cálculo y Álgebra con MATLAB/Octave, y Física.',
   },
   {
     title: 'CFGS en Desarrollo de Aplicaciones Multiplataforma',
     center: 'IES Ágora, Cáceres',
     period: '2024 – 2026',
+    detail:
+      'Java y JavaScript, HTML y CSS, bases de datos con MySQL, desarrollo Android y web con Angular. Proyecto final: FitJourney. Prácticas en VIEWNEXT.',
   },
 ];
 
 export const COURSES = [
   { title: 'Spring Framework & Spring Boot desde cero a experto', center: 'Udemy', period: '2026' },
   { title: 'Lambdas y Streams en Java', center: 'Udemy', period: '2026' },
+  { title: 'Gestión continua de la calidad del software con SonarQube', center: 'Udemy', period: '2026' },
 ];
 
 export const LANGUAGES = [
