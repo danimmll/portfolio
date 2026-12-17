@@ -39,9 +39,9 @@ export const EXPERIENCE: Experience[] = [
       'Procesos batch con Spring Batch para el tratamiento de ficheros de ancho fijo.',
       'Análisis y depuración de consultas en Oracle SQL para localizar el origen de los errores.',
       'Pruebas de integración de una API que se conectaba con un servicio de inteligencia artificial.',
-      'Trabajo en equipo con Scrum, control de versiones con Git y los estándares de calidad del cliente.',
+      'Trabajo en equipo con metodología Scrum siguiendo los estándares de calidad del cliente.',
     ],
-    tags: ['Java', 'Spring Batch', 'Oracle SQL', 'Git', 'Scrum'],
+    tags: ['Java', 'Spring Batch', 'Oracle SQL', 'Scrum'],
   },
   {
     company: 'VIEWNEXT',
